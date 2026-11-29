@@ -53,7 +53,13 @@ Tuy nhiên, cần cải thiện khả năng phân tích ERD và hiểu sâu hơn
 - `public/js/validators.js` nằm trong commit [`d98340c`](https://github.com/iceruychi-netizen/PawPass-Hosothucung/commit/d98340c) (xem Task 3)
 
 **Khó khăn gặp phải:**
+
+—
+
 **Đánh giá bản thân:** 8/10
+
+---
+
 ## Task 3 — Database Integration
 
 **Tuần:** Tuần 1–2, ngày 13/11
@@ -68,7 +74,13 @@ Tuy nhiên, cần cải thiện khả năng phân tích ERD và hiểu sâu hơn
 - [`d98340c`](https://github.com/iceruychi-netizen/PawPass-Hosothucung/commit/d98340c) — upload phần 5 — database và test (tài khoản GitHub `hhuy82571-alt`)
 
 **Khó khăn gặp phải:**
+
+—
+
 **Đánh giá bản thân:** 8/10
+
+---
+
 ## Task 4 — Optimization
 
 **Tuần:** Tuần 2–3, ngày 13/11 – 20/11
@@ -82,7 +94,13 @@ Tuy nhiên, cần cải thiện khả năng phân tích ERD và hiểu sâu hơn
 - Không có commit riêng cho task này
 
 **Khó khăn gặp phải:**
+
+—
+
 **Đánh giá bản thân:** 8/10
+
+---
+
 ## Task 5 — Peer Review
 
 **Tuần:** —
@@ -92,8 +110,17 @@ Tuy nhiên, cần cải thiện khả năng phân tích ERD và hiểu sâu hơn
 Không tham gia trực tiếp. Phần review nhóm 2, nhóm 5 và xử lý góp ý do Hữu Triết thực hiện (xem Task 5 trong `README.md`).
 
 **Bằng chứng đóng góp:**
+
+- Không có commit riêng cho task này
+
 **Khó khăn gặp phải:**
+
+—
+
 **Đánh giá bản thân:** —
+
+---
+
 ## Khai báo sử dụng AI
 
 | Phần / file | Công cụ AI | AI làm gì | Tôi đã làm gì với phần đó |
