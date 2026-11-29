@@ -15,7 +15,7 @@
 | **Tên dự án** | PawPass — Sổ hộ chiếu thú cưng |
 | **GitHub Repository** | https://github.com/iceruychi-netizen/PawPass-Hosothucung |
 | **Web đang chạy** | https://pawpass-hosothucung-web.vercel.app/ |
-| **Video Demo** | https://www.youtube.com/watch?v=W2zrzrErFAk |
+| **Video Demo** | Web bản cuối: https://www.youtube.com/watch?v=2_xQbgEow48 <br> Prototype (Step 1): https://www.youtube.com/watch?v=W2zrzrErFAk |
 | **Ngày nộp** | 21/11/2026 (bản cập nhật sau bản chấm thử: 29/11/2026) |
 
 ### Thành viên nhóm
@@ -163,7 +163,7 @@ Nhóm làm theo quy trình 3 bước: **Step 1 Prototype → Step 2 tài liệu 
 | Hoàn thành UI cơ bản | 21/11/2026 | Đúng hạn — hoàn thành **12/11/2026** (code Step 3, chạy được trên Vercel) |
 | Tích hợp database xong | 21/11/2026 | Đúng hạn — hoàn thành **12/11/2026** (Vercel + Neon + Vercel Blob, đăng ký / lưu thú cưng / tải ảnh chạy được) |
 | Optimization & peer review | 21/11/2026 | Đúng hạn — tối ưu: hoàn thành **13/11/2026** (Lighthouse, sửa giật, tăng tốc), bổ sung **20/11/2026** (Tailwind, Giới thiệu / Liên hệ, Google Analytics, Sentry) · Peer review: hoàn thành (review nhóm 2 và nhóm 5, xử lý 3 góp ý của nhóm 2) |
-| Nộp bài | 21/11/2026 | Đúng hạn — báo cáo, self-report và video hoàn thành ngày 20/11/2026 |
+| Nộp bài | 21/11/2026 | Đúng hạn — báo cáo, self-report và video prototype hoàn thành ngày 20/11/2026; bổ sung video demo web bản cuối ngày 29/11/2026 |
 
 Ngày hoàn thành lấy từ ngày tạo prototype, ảnh chụp màn hình khi deploy và lịch sử commit. Hạn nộp của môn là 21/11/2026, nhóm không có hạn riêng cho từng milestone nên cột Deadline dùng ngày nộp.
 
